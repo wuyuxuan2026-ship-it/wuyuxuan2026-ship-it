@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Leon
 
-<!--
-**wuyuxuan2026-ship-it/wuyuxuan2026-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master of Computer Science student at The University of Queensland in Brisbane. I build web applications with Python and Django, and I'm interested in backend and full-stack development. Right now I'm learning how to take a design from Figma to a deployed web app.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [EventNow](https://github.com/wuyuxuan2026-ship-it/EventNow) lets organisers create events with multiple sessions and lets attendees manage their registrations. I built it with Django, HTMX and Bootstrap and added an AI interview coach.
+- [CHUNITHM song picker](https://github.com/wuyuxuan2026-ship-it/chuni-draw) is a JavaScript tool for a rhythm game I play. Pick a chart difficulty and level, and it draws a song to try next.
+
+## Tools I use
+
+Python, Django, JavaScript, HTMX, Bootstrap, SQL and Git.
+
+## Get in touch
+
+For questions about my projects or ideas for collaboration, [open an issue on this profile repository](https://github.com/wuyuxuan2026-ship-it/wuyuxuan2026-ship-it/issues).
