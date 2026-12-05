@@ -13,4 +13,6 @@ Python, Django, JavaScript, HTMX, Bootstrap, SQL and Git.
 
 ## Get in touch
 
+[Portfolio](https://leon-portfolio.leon-piggyway-lab.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/yuxuan-wu-dev/)
+
 For questions about my projects or ideas for collaboration, [open an issue on this profile repository](https://github.com/wuyuxuan2026-ship-it/wuyuxuan2026-ship-it/issues).
